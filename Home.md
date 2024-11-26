@@ -1,1 +1,6 @@
-Welcome to the whbook.github.io wiki!
+欢迎访问whbook.github.io!
+这里列出了一些公版的人文数据集，你可以基于这些数据集进行产品开发或大数据模型训练。
+如有需要，请我与联系：15213149@qq.com
+
+# 中国文化
+[[连环画4700册]]
