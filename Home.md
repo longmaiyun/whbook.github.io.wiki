@@ -1,1 +1,1 @@
-Welcome to the whbook.github.io wiki!
+欢迎访问whbook.github.io wiki!
